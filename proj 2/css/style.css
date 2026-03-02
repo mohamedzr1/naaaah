@@ -1,0 +1,23 @@
+*{
+    padding: 1px;
+    margin: 1px;
+  
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.bla{margin-bottom: 15px;}
+
+
+table {
+      
+        border-collapse: collapse;
+        border: 2px solid black;
+        border-spacing: 15px; 
+        background-color: rgb(236, 230, 230);
+    }
+
+th, td {
+    border: 1px solid black; 
+    padding: 8px; 
+  }
